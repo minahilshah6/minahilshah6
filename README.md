@@ -4,7 +4,11 @@
 
 ## About me
 
-I’m **Minahil Shah**. I build responsive websites, design brand visuals, and create social content for small businesses and creators. I’m currently taking the **AI Mastery course at DNY Global Solutions**, where I’m learning how to use AI tools in web design and content production.
+I’m **Minahil Shah**, a web developer and digital creative. I build responsive websites and create brand visuals for small businesses and creators. My work also includes logo design, digital marketing, and short-form video editing, so I can carry a consistent look from a website to a social feed.
+
+My projects include **SIESTA**, a fashion storefront with a wishlist, shopping bag, and chatbot, and the **Forma Frame Studio showreel**, a 42-second introduction to the studio’s design, web, and video services. I enjoy making it easy for visitors to find what they need, whether they’re browsing a store or learning about a brand for the first time.
+
+I’m currently taking the **AI Mastery course at DNY Global Solutions** and exploring how AI tools can support website design and content production.
 
 ## Skills & tools
 
