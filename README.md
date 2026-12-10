@@ -41,7 +41,7 @@ I work with small businesses, independent brands, and creators on websites, visu
 [![Explore my public portfolio repository](minahil-work-banner.png)](https://github.com/minahilshah6/Minahil-portfolio)
 
 - **Minahil Shah Portfolio** · My public portfolio files. [View repository](https://github.com/minahilshah6/Minahil-portfolio)
-- **SIESTA** · A fashion storefront project with a wishlist, shopping bag, and chatbot.
+- **SIESTA Storefront & Chatbot** · Try the product filters, wishlist, shopping bag, and demo assistant. [Open live demo](https://minahilshah6.github.io/minahilshah6/siesta-demo.html)
 - **Forma Frame Studio showreel** · A short studio introduction covering brand design, websites, and video editing. [Watch the reel](https://www.instagram.com/p/DgxkghtRGeu/)
 
 ## Let’s connect
