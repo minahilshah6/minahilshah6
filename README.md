@@ -1,11 +1,12 @@
 ![Minahil Shah — web development, graphic design and digital marketing](minahil-profile-banner.png)
 
 <p align="center">
-  <a href="mailto:minahilshahminahil6@gmail.com"><img src="./github-email-button.png" alt="Email Minahil Shah" width="156"></a>
-  <a href="https://wa.me/923201400188"><img src="./github-whatsapp-button.png" alt="Message Minahil Shah on WhatsApp" width="207"></a>
+  <a href="mailto:minahilshahminahil6@gmail.com"><img src="./github-email-button.png" alt="Email" width="108"></a>
+  <a href="https://wa.me/923201400188"><img src="./github-whatsapp-button.png" alt="WhatsApp" width="130"></a>
+  <a href="https://www.instagram.com/formaframe.studio/"><img src="./github-instagram-button.png" alt="Instagram @formaframe.studio" width="130"></a>
 </p>
 
-[Explore my portfolio](https://github.com/minahilshah6/Minahil-portfolio) · [Forma Frame Studio](https://www.instagram.com/formaframe.studio/) · [Services](#services) · [Contact](#lets-connect)
+[Explore my portfolio](https://github.com/minahilshah6/Minahil-portfolio) · [Services](#services) · [Contact](#lets-connect)
 
 ## About me
 
