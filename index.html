@@ -10,14 +10,18 @@
   <meta property="og:image" content="https://minahilshah6.github.io/minahilshah6/minahil-profile-chatbots.png">
   <title>Minahil Shah | Portfolio</title>
   <link rel="stylesheet" href="portfolio.css?v=20261210-2">
-  <style>.portrait-plate img, .feature-image img { height: auto; }</style>
+  <style>
+    .portrait-plate img, .feature-image img { height: auto; }
+    #demo .process-list, #demo .process-list li { border-color: #455873; }
+    #demo .about-grid p { color: #dce5f1; }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header dark">
     <nav class="wrap" aria-label="Main navigation">
       <a class="identity" href="./"><span aria-hidden="true">MS</span>Minahil Shah</a>
-      <div class="nav-links"><a href="#work">Projects</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+      <div class="nav-links"><a href="#work">Projects</a><a href="#demo">Demo</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div>
     </nav>
   </header>
   <main id="main">
@@ -49,7 +53,7 @@
           <p class="tag">Website design and development</p>
           <h3>SIESTA Fashion Storefront</h3>
           <p>A fashion e-commerce prototype with category filters, product search, a wishlist, a shopping bag, and a storefront assistant. Visitors can try the shopping flow without entering payment details.</p>
-          <div class="links"><a class="button primary" href="siesta-demo.html">Open live demo</a><a class="text-link" href="case-studies.html#siesta">Read case study</a></div>
+          <div class="links"><a class="text-link" href="case-studies.html#siesta">Read case study</a><a class="text-link" href="#demo">See the website demo</a></div>
         </div>
       </article>
       <div class="card-grid">
@@ -71,6 +75,25 @@
             <a class="text-link" href="case-studies.html#forma-reel">Watch the showreel</a>
           </div>
         </article>
+      </div>
+    </section>
+    <section class="dark section" id="demo" aria-labelledby="demo-title">
+      <div class="wrap">
+        <div class="about-grid">
+          <div>
+            <h2 id="demo-title">Website demo</h2>
+            <p class="intro" style="margin-top:.85rem">SIESTA is a fashion storefront prototype. Try the shopping flow and chatbot in your browser.</p>
+            <div class="contact-buttons"><a class="button" href="siesta-demo.html">Open SIESTA website demo</a></div>
+          </div>
+          <div>
+            <ol class="process-list">
+              <li><h3>Browse the collection</h3><p>Search for a product, filter by category, or sort by price.</p></li>
+              <li><h3>Save or add a product</h3><p>Tap the heart to save an item to the wishlist, or select Add to Bag to see the sample order total.</p></li>
+              <li><h3>Try the chatbot</h3><p>Open the chat and ask about products, prices, or your bag. The demo assistant has preset answers.</p></li>
+            </ol>
+            <p class="intro" style="margin-top:1rem">Checkout is simulated and takes no payments.</p>
+          </div>
+        </div>
       </div>
     </section>
     <section class="service-section section" id="services" aria-labelledby="services-title">
