@@ -1,4 +1,4 @@
-![Minahil Shah — web development, graphic design and digital marketing](minahil-profile-cover.png)
+![Minahil Shah — web development, graphic design, digital marketing and AI Chatbots](minahil-profile-chatbots.png)
 
 <p align="center">
   <a href="mailto:minahilshahminahil6@gmail.com"><img src="./contact-email.png" alt="Email" width="108"></a>
