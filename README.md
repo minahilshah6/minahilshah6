@@ -1,5 +1,10 @@
 ![Minahil Shah — web development, graphic design and digital marketing](minahil-profile-banner.png)
 
+<p align="center">
+  <a href="mailto:minahilshahminahil6@gmail.com"><img src="./github-email-button.png" alt="Email Minahil Shah" width="156"></a>
+  <a href="https://wa.me/923201400188"><img src="./github-whatsapp-button.png" alt="Message Minahil Shah on WhatsApp" width="207"></a>
+</p>
+
 [Explore my portfolio](https://github.com/minahilshah6/Minahil-portfolio) · [Forma Frame Studio](https://www.instagram.com/formaframe.studio/) · [Services](#services) · [Contact](#lets-connect)
 
 ## About me
@@ -48,3 +53,4 @@ For website, design, and short-form video projects, send me a message at [@forma
 
 - **Phone** · 03201400188
 - **Email** · [minahilshahminahil6@gmail.com](mailto:minahilshahminahil6@gmail.com)
+- **WhatsApp** · [Chat on WhatsApp](https://wa.me/923201400188)
