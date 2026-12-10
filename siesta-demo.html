@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIESTA | Storefront Demo by Minahil Shah</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#101e38;--white:#fff;--cream:#f6f5f1;--grey:#777;--border:#e5e5e5}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--navy);background:#fff}
+a{text-decoration:none;color:inherit}button{font:inherit;cursor:pointer}
+.announcement{background:var(--navy);color:#fff;text-align:center;padding:10px;font-size:10px;letter-spacing:2px}
+.header{height:85px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;border-bottom:1px solid var(--border);background:#fff;position:sticky;top:0;z-index:20}
+.logo{font-family:'Playfair Display',serif;font-size:35px;letter-spacing:7px;font-weight:700}
+.nav,.header-actions{display:flex;align-items:center;gap:28px}.nav a,.header-actions button{font-size:11px;letter-spacing:1px;background:none;border:none;color:var(--navy)}.header-actions button{font-size:13px}.menu-toggle{display:none}
+.search-bar{display:none;padding:15px 5%;border-bottom:1px solid var(--border)}.search-bar.show{display:block}.search-bar input{width:100%;padding:12px;border:1px solid var(--border)}
+.hero{height:620px;position:relative;display:flex;align-items:center;overflow:hidden;background:#d9dce0}
+.hero-image{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,20,38,.58),transparent 85%),url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1800') center 35%/cover}
+.hero-content{position:relative;color:#fff;margin-left:10%;max-width:550px}.hero-content p,.eyebrow{font-size:10px;letter-spacing:3px;margin-bottom:20px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(48px,7vw,88px);line-height:1.08;font-weight:500;margin-bottom:35px}
+.primary-btn,.light-btn{display:inline-block;padding:16px 26px;background:var(--navy);color:#fff;border:1px solid var(--navy);font-size:10px;letter-spacing:2px;transition:.25s}
+.primary-btn:hover{background:#fff;color:var(--navy)}.hero .primary-btn{background:#fff;color:var(--navy);border-color:#fff}
+.hero-note{position:absolute;right:5%;bottom:30px;color:#fff;font-size:10px;letter-spacing:2px}
+.intro{text-align:center;padding:100px 20px}.intro h2,.section-heading h2,.newsletter h2{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(30px,4vw,48px);line-height:1.2;margin-bottom:20px}
+.intro>p:last-child,.newsletter>p:not(.eyebrow){color:var(--grey);font-size:13px}
+.categories,.products-section{padding:60px 5%}.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:35px}.section-heading .eyebrow{margin-bottom:10px}
+.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.category-card{height:440px;position:relative;overflow:hidden;background:var(--cream)}
+.category-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.category-card:hover img{transform:scale(1.04)}
+.category-card span{position:absolute;bottom:25px;left:25px;background:#fff;padding:13px 22px;font-size:11px;letter-spacing:2px}
+.filters{display:flex;gap:25px;margin-bottom:30px;flex-wrap:wrap}.filter{background:none;border:none;color:#777;font-size:10px;letter-spacing:1.5px;padding-bottom:7px}
+.filter.active{color:var(--navy);border-bottom:1px solid var(--navy)}#sortSelect{border:1px solid var(--border);padding:10px;background:#fff;color:var(--navy)}
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 16px}.product-image{height:360px;position:relative;overflow:hidden;background:var(--cream)}
+.product-image img{width:100%;height:100%;object-fit:cover;transition:.4s}.product-card:hover .product-image img{transform:scale(1.04)}
+.product-tag{position:absolute;top:12px;left:12px;background:#fff;padding:7px 10px;font-size:9px;letter-spacing:1px}
+.wish-btn{position:absolute;top:12px;right:12px;width:34px;height:34px;border:none;background:#fff;border-radius:50%;font-size:20px}
+.product-info{padding:15px 0}.product-info h3{font-size:12px;font-weight:500;margin-bottom:8px}.product-info p{font-size:12px;font-weight:700}
+.add-btn{width:100%;margin-top:12px;padding:12px;background:#fff;border:1px solid var(--navy);color:var(--navy);font-size:10px;letter-spacing:1px}.add-btn:hover{background:var(--navy);color:#fff}
+.campaign{height:550px;position:relative;margin:60px 0;overflow:hidden}.campaign img{width:100%;height:100%;object-fit:cover;filter:brightness(.65)}
+.campaign-text{position:absolute;top:50%;left:10%;transform:translateY(-50%);color:#fff}.campaign-text p{font-size:10px;letter-spacing:3px}
+.campaign-text h2{font-family:'Playfair Display',serif;font-size:70px;font-weight:500;margin:20px 0 30px}.light-btn{background:#fff;color:var(--navy);border-color:#fff}
+.newsletter{text-align:center;padding:100px 20px;background:var(--cream)}.newsletter form{display:flex;max-width:500px;margin:35px auto 0;border-bottom:1px solid var(--navy)}
+.newsletter input{flex:1;min-width:0;padding:15px 5px;border:none;outline:none;background:transparent}.newsletter form button{border:none;background:transparent;font-size:10px;letter-spacing:1px;color:var(--navy)}
+.message{margin-top:15px;font-size:12px}.footer{background:var(--navy);color:#fff;padding:65px 5% 25px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:35px}
+.footer .logo{color:#fff}.footer-brand p{margin-top:15px;font-size:12px;color:#c4cbd5}.footer h4{font-size:10px;letter-spacing:2px;margin-bottom:20px}
+.footer>div:not(:first-child) a{display:block;font-size:12px;color:#c4cbd5;margin:12px 0}
+.copyright{grid-column:1/-1;border-top:1px solid #39465d;padding-top:25px;font-size:9px;letter-spacing:1px;color:#c4cbd5}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:50;visibility:hidden;opacity:0;transition:.3s}.overlay.open{visibility:visible;opacity:1}
+.cart-panel{background:#fff;width:min(430px,100%);height:100%;margin-left:auto;padding:28px;display:flex;flex-direction:column}
+.cart-heading{display:flex;justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:20px}
+.cart-heading h2{font-family:'Playfair Display',serif;font-weight:500}.cart-heading button{background:none;border:none;font-size:20px}
+#cartItems{overflow-y:auto;flex:1}.cart-item{display:flex;gap:15px;padding:18px 0;border-bottom:1px solid var(--border)}
+.cart-item img{width:75px;height:95px;object-fit:cover}.cart-item h4{font-size:12px;margin-bottom:8px}.cart-item p{font-size:12px;margin-bottom:10px}
+.remove-btn{border:none;background:none;text-decoration:underline;font-size:11px}.cart-bottom{border-top:1px solid var(--border);padding-top:20px}
+.cart-bottom p{display:flex;justify-content:space-between;margin-bottom:20px}.full-btn{width:100%;text-align:center}
+@media(max-width:900px){.product-grid{grid-template-columns:repeat(2,1fr)}.product-image{height:350px}.category-card{height:340px}}
+@media(max-width:650px){.header{height:70px;padding:0 4%}.logo{font-size:25px;letter-spacing:4px}.menu-toggle{display:block;border:none;background:none;font-size:22px}
+.nav{display:none;position:absolute;top:70px;left:0;width:100%;background:#fff;padding:25px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--border)}
+.nav.open{display:flex}.header-actions{gap:12px}.header-actions button{font-size:10px}.hero{height:520px}.hero-content{margin-left:7%}
+.category-grid{grid-template-columns:1fr}.category-card{height:420px}.products-section,.categories{padding:45px 4%}.product-grid{gap:20px 10px}
+.product-image{height:260px}.product-info h3{font-size:11px}.section-heading{align-items:flex-start;gap:15px;flex-direction:column}
+.campaign{height:400px}.campaign-text h2{font-size:52px}.footer{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}}
+
+/* SIESTA chatbot */
+.chat-launcher{position:fixed;right:25px;bottom:25px;z-index:70;display:flex;align-items:center;gap:10px;padding:14px 19px;border:0;border-radius:30px;background:var(--navy);color:#fff;box-shadow:0 8px 28px #101e3833;font-size:10px;letter-spacing:1.5px}
+.chat-launcher-icon{font-size:18px}
+.chat-widget{position:fixed;right:25px;bottom:88px;z-index:71;width:min(365px,calc(100vw - 30px));height:490px;max-height:calc(100vh - 115px);display:none;flex-direction:column;background:#fff;border:1px solid #e7e7e7;border-radius:15px;overflow:hidden;box-shadow:0 15px 50px #101e382b}
+.chat-widget.open{display:flex}
+.chat-header{display:flex;align-items:center;justify-content:space-between;padding:17px 18px;background:var(--navy);color:#fff}
+.chat-brand{display:flex;align-items:center;gap:11px}.chat-avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--navy);font-family:'Playfair Display',serif;font-size:20px}
+.chat-brand strong{display:block;font-size:10px;letter-spacing:1.5px}.chat-brand small{display:block;margin-top:5px;color:#d8deea;font-size:10px}
+.online-dot{display:inline-block;width:7px;height:7px;margin-right:5px;border-radius:50%;background:#7ed6a4}
+.chat-close{border:0;background:transparent;color:#fff;font-size:26px;line-height:1}
+.chat-messages{flex:1;overflow-y:auto;padding:18px 14px;background:#fafaf8}
+.chat-message{max-width:88%;margin:0 0 12px;padding:11px 13px;border-radius:12px;font-size:12px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+.bot-message{background:#fff;border:1px solid #ececec;color:var(--navy);border-top-left-radius:3px}
+.user-message{margin-left:auto;background:var(--navy);color:#fff;border-top-right-radius:3px}
+.chat-quick-replies{display:flex;flex-wrap:wrap;gap:7px;margin:2px 0 12px}
+.chat-quick-replies button{border:1px solid #d9deE7;border-radius:18px;padding:7px 10px;background:#fff;color:var(--navy);font-size:10px}
+.chat-input-area{display:flex;gap:8px;padding:12px;border-top:1px solid #eee;background:#fff}
+.chat-input-area input{flex:1;min-width:0;border:1px solid #e3e3e3;border-radius:22px;padding:11px 14px;outline:none;font:12px 'DM Sans',sans-serif}
+.chat-input-area input:focus{border-color:var(--navy)}
+.chat-input-area button{width:39px;height:39px;border:0;border-radius:50%;background:var(--navy);color:#fff;font-size:17px}
+.chat-footnote{text-align:center;padding:0 8px 9px;background:#fff;color:#999;font-size:9px}
+@media(max-width:650px){.chat-launcher{right:15px;bottom:15px}.chat-widget{right:15px;bottom:75px;height:min(490px,calc(100vh - 95px))}}
+
+</style>
+</head>
+<body>
+<div class="announcement">PORTFOLIO DEMO · SIESTA · <a href="case-studies.html#siesta" style="color:inherit;text-decoration:underline">Back to the case study</a></div>
+<header class="header">
+<button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+<a href="#" class="logo">SIESTA</a>
+<nav class="nav" id="nav"><a href="#new">NEW IN</a><a href="#clothing">CLOTHING</a><a href="#new">DRESSES</a><a href="#collection">COLLECTION</a></nav>
+<div class="header-actions"><button id="searchToggle" aria-label="Search">⌕</button><button id="wishlistButton" aria-label="Wishlist">♡</button><button id="bagButton" aria-label="Shopping bag">BAG (<span id="bagCount">0</span>)</button></div>
+</header>
+<div class="search-bar" id="searchBar"><input type="search" id="searchInput" placeholder="Search products..."></div>
+<main>
+<section class="hero"><div class="hero-image"></div><div class="hero-content"><p>THE ART OF EVERYDAY STYLE</p><h1>Elegance in<br>Every Detail.</h1><a href="#new" class="primary-btn">EXPLORE COLLECTION</a></div><span class="hero-note">SIESTA / WOMEN 2026</span></section>
+<section class="intro" id="collection"><p class="eyebrow">A NEW POINT OF VIEW</p><h2>Designed for the woman<br>who defines her own style.</h2><p>Timeless silhouettes. Modern essentials. Effortless elegance.</p></section>
+<section class="categories" id="clothing"><div class="section-heading"><div><p class="eyebrow">EXPLORE SIESTA</p><h2>Shop by Category</h2></div></div>
+<div class="category-grid">
+<a href="#new" class="category-card" data-category="Dresses"><img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=900" alt="Women's dresses"><span>DRESSES</span></a>
+<a href="#new" class="category-card" data-category="Tops"><img src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?w=900" alt="Women's tops"><span>TOPS</span></a>
+<a href="#new" class="category-card" data-category="Co-ords"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900" alt="Women's outfits"><span>CO-ORD SETS</span></a>
+</div></section>
+<section class="products-section" id="new"><div class="section-heading"><div><p class="eyebrow">THE LATEST EDIT</p><h2>New Arrivals</h2></div>
+<select id="sortSelect" aria-label="Sort products"><option value="default">Sort by</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select></div>
+<div class="filters"><button class="filter active" data-filter="All">ALL</button><button class="filter" data-filter="Dresses">DRESSES</button><button class="filter" data-filter="Tops">TOPS</button><button class="filter" data-filter="Co-ords">CO-ORDS</button></div>
+<div class="product-grid" id="productGrid"></div></section>
+<section class="campaign"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1800" alt="SIESTA fashion campaign"><div class="campaign-text"><p>THE SIESTA EDIT</p><h2>Less, but<br>better.</h2><a href="#new" class="light-btn">DISCOVER MORE</a></div></section>
+<section class="newsletter"><p class="eyebrow">NEWSLETTER FORM DEMO</p><h2>A little note from SIESTA.</h2><p>Try the form with a sample email. The demo does not send or save it.</p>
+<form id="newsletterForm"><input type="email" id="emailInput" placeholder="Sample email address" required><button type="submit">Try newsletter form</button></form><p id="newsletterMessage" class="message"></p></section>
+</main>
+<footer class="footer"><div class="footer-brand"><a href="#" class="logo">SIESTA</a><p>Modern fashion. Timeless feeling.</p></div>
+<div><h4>EXPLORE</h4><a href="#new">New Arrivals</a><a href="#clothing">Categories</a><a href="#collection">Our Collection</a></div>
+<div><h4>HELP</h4><a href="case-studies.html#siesta">About this demo</a></div>
+<div><h4>PORTFOLIO</h4><a href="./">Minahil Shah</a></div><p class="copyright">SIESTA storefront concept · Portfolio demo</p></footer>
+<div class="overlay" id="overlay"><aside class="cart-panel"><div class="cart-heading"><h2>Your Shopping Bag</h2><button id="closeCart" aria-label="Close bag">✕</button></div><div id="cartItems"></div>
+<div class="cart-bottom"><p>Total <strong id="cartTotal">Rs. 0</strong></p><button id="checkoutButton" class="primary-btn full-btn">PROCEED TO CHECKOUT</button></div></aside></div>
+<script>
+const products=[
+{id:1,name:"The Midnight Dress",category:"Dresses",price:8500,image:"https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=700",tag:"NEW"},
+{id:2,name:"Classic White Top",category:"Tops",price:4200,image:"https://images.unsplash.com/photo-1551163943-3f6a855d1153?w=700",tag:"NEW"},
+{id:3,name:"Modern Co-ord Set",category:"Co-ords",price:9200,image:"https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700",tag:"TRENDING"},
+{id:4,name:"Evening Elegance",category:"Dresses",price:10500,image:"https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=700",tag:""},
+{id:5,name:"Minimal Beige Top",category:"Tops",price:3900,image:"https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?w=700",tag:"NEW"},
+{id:6,name:"Everyday Co-ord",category:"Co-ords",price:7800,image:"https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700",tag:""},
+{id:7,name:"The White Dress",category:"Dresses",price:8900,image:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=700",tag:""},
+{id:8,name:"Essential Shirt",category:"Tops",price:4500,image:"https://images.unsplash.com/photo-1598554747436-c9293d6a588f?w=700",tag:""}];
+let cart=[],wishlist=[],activeFilter="All",showingWishlist=false;
+const grid=document.getElementById("productGrid"),bagCount=document.getElementById("bagCount");
+function renderProducts(){
+const search=document.getElementById("searchInput").value.toLowerCase();
+let visible=products.filter(p=>(activeFilter==="All"||p.category===activeFilter)&&p.name.toLowerCase().includes(search));
+if(showingWishlist)visible=visible.filter(p=>wishlist.includes(p.id));
+const sort=document.getElementById("sortSelect").value;if(sort==="low")visible.sort((a,b)=>a.price-b.price);if(sort==="high")visible.sort((a,b)=>b.price-a.price);
+grid.innerHTML=visible.map(p=>`<article class="product-card"><div class="product-image"><img src="${p.image}" alt="${p.name}" loading="lazy">${p.tag?`<span class="product-tag">${p.tag}</span>`:""}<button class="wish-btn" onclick="toggleWishlist(${p.id})" aria-label="Toggle wishlist">${wishlist.includes(p.id)?"♥":"♡"}</button></div><div class="product-info"><h3>${p.name}</h3><p>Rs. ${p.price.toLocaleString("en-PK")}</p><button class="add-btn" onclick="addToCart(${p.id})">ADD TO BAG</button></div></article>`).join("")||"<p>No products found.</p>";
+}
+function addToCart(id){const p=products.find(x=>x.id===id),old=cart.find(x=>x.id===id);if(old)old.quantity++;else cart.push({...p,quantity:1});updateCart();}
+function removeFromCart(id){cart=cart.filter(x=>x.id!==id);updateCart();}
+function updateCart(){bagCount.textContent=cart.reduce((s,x)=>s+x.quantity,0);document.getElementById("cartItems").innerHTML=cart.length?cart.map(x=>`<div class="cart-item"><img src="${x.image}" alt="${x.name}"><div><h4>${x.name}</h4><p>Rs. ${x.price.toLocaleString("en-PK")} × ${x.quantity}</p><button class="remove-btn" onclick="removeFromCart(${x.id})">REMOVE</button></div></div>`).join(""):"<p style='padding:25px 0'>Your bag is currently empty.</p>";
+const total=cart.reduce((s,x)=>s+x.price*x.quantity,0);document.getElementById("cartTotal").textContent="Rs. "+total.toLocaleString("en-PK");}
+function toggleWishlist(id){wishlist=wishlist.includes(id)?wishlist.filter(x=>x!==id):[...wishlist,id];renderProducts();}
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{showingWishlist=false;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x===b));activeFilter=b.dataset.filter;renderProducts();}));
+document.getElementById("sortSelect").addEventListener("change",renderProducts);document.getElementById("searchInput").addEventListener("input",renderProducts);
+document.getElementById("searchToggle").addEventListener("click",()=>document.getElementById("searchBar").classList.toggle("show"));
+document.getElementById("bagButton").addEventListener("click",()=>document.getElementById("overlay").classList.add("open"));
+document.getElementById("closeCart").addEventListener("click",()=>document.getElementById("overlay").classList.remove("open"));
+document.getElementById("overlay").addEventListener("click",e=>{if(e.target.id==="overlay")e.currentTarget.classList.remove("open");});
+document.getElementById("menuToggle").addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));
+document.getElementById("wishlistButton").addEventListener("click",()=>{showingWishlist=true;activeFilter="All";document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.dataset.filter==="All"));renderProducts();document.getElementById("new").scrollIntoView({behavior:"smooth"});});
+document.getElementById("newsletterForm").addEventListener("submit",e=>{e.preventDefault();document.getElementById("newsletterMessage").textContent="Demo form submitted. Your email has not been saved.";e.target.reset();});
+document.getElementById("checkoutButton").addEventListener("click",()=>{if(!cart.length){alert("Your shopping bag is empty.");return;}alert("Checkout demo: Connect a real payment and order system before accepting orders.");});
+document.querySelectorAll(".category-card").forEach(c=>c.addEventListener("click",()=>{showingWishlist=false;activeFilter=c.dataset.category;document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.dataset.filter===activeFilter));renderProducts();}));
+renderProducts();updateCart();
+</script>
+
+<!-- SIESTA customer-support chatbot -->
+<button class="chat-launcher" id="chatLauncher" type="button" aria-label="Open SIESTA chat">
+  <span class="chat-launcher-icon">✦</span><span>CHAT WITH US</span>
+</button>
+<section class="chat-widget" id="chatWidget" aria-label="SIESTA customer support" aria-hidden="true">
+  <header class="chat-header">
+    <div class="chat-brand">
+      <div class="chat-avatar">S</div>
+      <div><strong>SIESTA ASSISTANT</strong><small><span class="online-dot"></span> Here to help</small></div>
+    </div>
+    <button class="chat-close" id="chatClose" type="button" aria-label="Close chat">×</button>
+  </header>
+  <div class="chat-messages" id="chatMessages" aria-live="polite">
+    <div class="chat-message bot-message">Hello! Welcome to SIESTA. ✨ How can I help you today?</div>
+    <div class="chat-quick-replies">
+      <button type="button" data-chat="Show me your products">View products</button>
+      <button type="button" data-chat="What are your prices?">Prices</button>
+      <button type="button" data-chat="How can I contact you?">Contact</button>
+    </div>
+  </div>
+  <form class="chat-input-area" id="chatForm">
+    <input id="chatInput" type="text" placeholder="Type your message..." autocomplete="off" aria-label="Type your message" maxlength="300">
+    <button type="submit" aria-label="Send message">➤</button>
+  </form>
+  <p class="chat-footnote">SIESTA virtual assistant · Demo</p>
+</section>
+
+<script>
+
+// SIESTA demo chatbot: answers common store questions locally (no external AI service).
+(function(){
+  const launcher=document.getElementById("chatLauncher");
+  const widget=document.getElementById("chatWidget");
+  const close=document.getElementById("chatClose");
+  const form=document.getElementById("chatForm");
+  const input=document.getElementById("chatInput");
+  const messages=document.getElementById("chatMessages");
+  if(!launcher||!widget||!form||!input||!messages)return;
+
+  function openChat(){
+    widget.classList.add("open");
+    widget.setAttribute("aria-hidden","false");
+    launcher.style.display="none";
+    input.focus();
+  }
+  function closeChat(){
+    widget.classList.remove("open");
+    widget.setAttribute("aria-hidden","true");
+    launcher.style.display="flex";
+  }
+  launcher.addEventListener("click",openChat);
+  close.addEventListener("click",closeChat);
+
+  function addMessage(text,kind){
+    const item=document.createElement("div");
+    item.className="chat-message "+(kind==="user"?"user-message":"bot-message");
+    item.textContent=text;
+    messages.appendChild(item);
+    messages.scrollTop=messages.scrollHeight;
+  }
+  function replyTo(message){
+    const q=message.toLowerCase();
+    if(/hello|hi|hey|salam|assalam/.test(q))
+      return "Hello! Welcome to SIESTA. ✨ I can help you explore our clothing, prices, shopping bag and contact details.";
+    if(/product|collection|dress|top|coord|co-ord|clothing|shop|show/.test(q)){
+      document.getElementById("new").scrollIntoView({behavior:"smooth"});
+      return "Here is our New Arrivals collection. You can filter Dresses, Tops and Co-ords, or use search to find an item.";
+    }
+    if(/price|cost|how much|rs|rupee/.test(q)){
+      const lines=products.map(p=>p.name+" — Rs. "+p.price.toLocaleString("en-PK"));
+      return "Here are the current sample prices shown on this demo store:\n"+lines.join("\n");
+    }
+    if(/bag|cart|order|checkout/.test(q)){
+      document.getElementById("overlay").classList.add("open");
+      return "I have opened your shopping bag. You can review or remove items there. Checkout is currently a demo and does not accept real payments.";
+    }
+    if(/wish|favorite|favourite|heart/.test(q)){
+      document.getElementById("wishlistButton").click();
+      return "Your wishlist is open in the New Arrivals section. Tap the heart on a product to add or remove it.";
+    }
+    if(/shipping|delivery|deliver|return|exchange|refund/.test(q))
+      return "Thanks for asking! This is a portfolio demo, so shipping, returns, and exchanges are not available.";
+    if(/contact|email|instagram|social/.test(q))
+      return "This is a portfolio demo. Use the link at the top of the page to return to the case study.";
+    if(/subscribe|newsletter|email updates/.test(q)){
+      document.querySelector(".newsletter").scrollIntoView({behavior:"smooth"});
+      return "You can find the newsletter sign-up near the bottom of the page. Enter a sample email there to try the form. The demo does not save it.";
+    }
+    if(/help|can you do|what can/.test(q))
+      return "I can help you browse products, check the sample prices, open your shopping bag or wishlist, and explain how the demo works. What would you like to do?";
+    return "Thanks for messaging SIESTA! I’m a demo assistant, so I can answer questions about products, prices, the shopping bag, and wishlist. Use the case study link at the top to return to the portfolio.";
+  }
+  function send(text){
+    const clean=text.trim();
+    if(!clean)return;
+    addMessage(clean,"user");
+    input.value="";
+    window.setTimeout(()=>addMessage(replyTo(clean),"bot"),250);
+  }
+  form.addEventListener("submit",event=>{event.preventDefault();send(input.value);});
+  messages.addEventListener("click",event=>{
+    const button=event.target.closest("[data-chat]");
+    if(button)send(button.dataset.chat);
+  });
+})();
+
+</script>
+</body>
+</html>
