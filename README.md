@@ -1,4 +1,4 @@
-![Minahil Shah — web development, graphic design and digital marketing](minahil-profile-banner.png)
+![Minahil Shah — web development, graphic design and digital marketing](minahil-profile-cover.png)
 
 <p align="center">
   <a href="mailto:minahilshahminahil6@gmail.com"><img src="./contact-email.png" alt="Email" width="108"></a>
@@ -17,7 +17,7 @@ I’m currently taking the **AI Mastery course at DNY Global Solutions** and exp
 ## Skills & tools
 
 **Web development**  
-<kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>GitHub</kbd>
+<kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>GitHub</kbd> <kbd>AI Chatbots</kbd>
 
 **Creative work**  
 <kbd>Graphic design</kbd> <kbd>Logo design</kbd> <kbd>Digital marketing</kbd> <kbd>Video editing</kbd>
