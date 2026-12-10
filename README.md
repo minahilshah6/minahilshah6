@@ -1,18 +1,38 @@
-# Minahil Shah
+![Minahil Shah — web development, graphic design and digital marketing](minahil-profile-banner.png)
 
-I build websites and create visual content for small brands. I bring together web development, graphic design, and digital marketing to help businesses present their work clearly online.
+[Explore my portfolio](https://github.com/minahilshah6/Minahil-portfolio) · [Forma Frame Studio](https://www.instagram.com/formaframe.studio/) · [Contact](#lets-connect)
 
-## Portfolio
+## About me
 
-[View my portfolio repository](https://github.com/minahilshah6/Minahil-portfolio) for examples of my web and design work.
+I’m **Minahil Shah**. I build responsive websites, design brand visuals, and create social content for small businesses and creators. I’m currently taking the **AI Mastery course at DNY Global Solutions**, where I’m learning how to use AI tools in web design and content production.
 
-## What I work on
+## Skills & tools
 
-- **Web development:** responsive websites and landing pages
-- **Graphic design:** logos, brand visuals, and social media graphics
-- **Digital marketing:** social media content and campaigns
-- **Video editing:** short-form videos and reels
+**Web development**  
+<kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>GitHub</kbd>
 
-## Currently learning
+**Creative work**  
+<kbd>Graphic design</kbd> <kbd>Logo design</kbd> <kbd>Digital marketing</kbd> <kbd>Video editing</kbd>
 
-I’m taking the AI Mastery course at DNY Global Solutions and exploring how AI tools can support web design, content creation, and editing.
+## What I can help with
+
+| Service | What I make |
+| --- | --- |
+| Website design and development | Responsive landing pages, portfolio sites, and storefronts |
+| Graphic design | Logos, social graphics, and brand visuals |
+| Digital marketing | Social media content and campaign support |
+| Video editing | Short-form videos, launch clips, and reels |
+
+## Selected work
+
+[![Explore my public portfolio repository](minahil-work-banner.png)](https://github.com/minahilshah6/Minahil-portfolio)
+
+- **Minahil Shah Portfolio** · My public portfolio files. [View repository](https://github.com/minahilshah6/Minahil-portfolio)
+- **SIESTA** · A fashion storefront project with a wishlist, shopping bag, and chatbot.
+- **Forma Frame Studio showreel** · A short studio introduction covering brand design, websites, and video editing. [Watch the reel](https://www.instagram.com/p/DgxkghtRGeu/)
+
+## Let’s connect
+
+[![Contact me through Forma Frame Studio on Instagram](minahil-contact-banner.png)](https://www.instagram.com/formaframe.studio/)
+
+For website, design, and short-form video projects, send me a message at [@formaframe.studio](https://www.instagram.com/formaframe.studio/).
