@@ -1,6 +1,6 @@
 ![Minahil Shah — web development, graphic design and digital marketing](minahil-profile-banner.png)
 
-[Explore my portfolio](https://github.com/minahilshah6/Minahil-portfolio) · [Forma Frame Studio](https://www.instagram.com/formaframe.studio/) · [Contact](#lets-connect)
+[Explore my portfolio](https://github.com/minahilshah6/Minahil-portfolio) · [Forma Frame Studio](https://www.instagram.com/formaframe.studio/) · [Services](#services) · [Contact](#lets-connect)
 
 ## About me
 
@@ -18,14 +18,19 @@ I’m currently taking the **AI Mastery course at DNY Global Solutions** and exp
 **Creative work**  
 <kbd>Graphic design</kbd> <kbd>Logo design</kbd> <kbd>Digital marketing</kbd> <kbd>Video editing</kbd>
 
-## What I can help with
+## Services
 
-| Service | What I make |
+I work with small businesses, independent brands, and creators on websites, visual design, and social content.
+
+| Service | What I can create |
 | --- | --- |
-| Website design and development | Responsive landing pages, portfolio sites, and storefronts |
-| Graphic design | Logos, social graphics, and brand visuals |
-| Digital marketing | Social media content and campaign support |
-| Video editing | Short-form videos, launch clips, and reels |
+| **Website design & development** | Responsive landing pages, personal portfolios, business sites, and e-commerce storefronts |
+| **Logo & brand design** | Logos, color palettes, and visual styles that fit your brand |
+| **Graphic design** | Social media posts, banners, promotional graphics, and covers |
+| **Digital marketing** | Social media content planning, captions, and campaign creatives |
+| **Short-form video editing** | Instagram Reels, promos, and brand videos with clean cuts, titles, and background audio |
+
+[Get in touch about a project](#lets-connect)
 
 ## Selected work
 
@@ -40,3 +45,6 @@ I’m currently taking the **AI Mastery course at DNY Global Solutions** and exp
 [![Contact me through Forma Frame Studio on Instagram](minahil-contact-banner.png)](https://www.instagram.com/formaframe.studio/)
 
 For website, design, and short-form video projects, send me a message at [@formaframe.studio](https://www.instagram.com/formaframe.studio/).
+
+- **Phone** · 03201400188
+- **Email** · [minahilshahminahil6@gmail.com](mailto:minahilshahminahil6@gmail.com)
