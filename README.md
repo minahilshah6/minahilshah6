@@ -1,16 +1,18 @@
-## Hi there 👋
+# Minahil Shah
 
-<!--
-**minahilshah6/minahilshah6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build websites and create visual content for small brands. I bring together web development, graphic design, and digital marketing to help businesses present their work clearly online.
 
-Here are some ideas to get you started:
+## Portfolio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[View my portfolio repository](https://github.com/minahilshah6/Minahil-portfolio) for examples of my web and design work.
+
+## What I work on
+
+- **Web development:** responsive websites and landing pages
+- **Graphic design:** logos, brand visuals, and social media graphics
+- **Digital marketing:** social media content and campaigns
+- **Video editing:** short-form videos and reels
+
+## Currently learning
+
+I’m taking the AI Mastery course at DNY Global Solutions and exploring how AI tools can support web design, content creation, and editing.
