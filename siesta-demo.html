@@ -197,18 +197,19 @@ renderProducts();updateCart();
   const messages=document.getElementById("chatMessages");
   if(!launcher||!widget||!form||!input||!messages)return;
 
-  function openChat(){
+  function openChat(focusInput = true){
     widget.classList.add("open");
     widget.setAttribute("aria-hidden","false");
     launcher.style.display="none";
-    input.focus();
+    if (focusInput) input.focus();
   }
   function closeChat(){
     widget.classList.remove("open");
     widget.setAttribute("aria-hidden","true");
     launcher.style.display="flex";
   }
-  launcher.addEventListener("click",openChat);
+  launcher.addEventListener("click", () => openChat());
+  if (window.location.hash === "#chat") openChat(false);
   close.addEventListener("click",closeChat);
 
   function addMessage(text,kind){
