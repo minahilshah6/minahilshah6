@@ -38,7 +38,10 @@ I work with small businesses, independent brands, and creators on websites, visu
 
 | Service | What I can create |
 | --- | --- |
-| **Website design & development** | Responsive landing pages, personal portfolios, business sites, and e-commerce storefronts |
+| **Website design & development** | Responsive landing pages, personal portfolios, and business sites |
+| **E-commerce storefronts** | Product catalogs, search, filters, wishlists, and shopping bag prototypes. [Try the SIESTA storefront](https://minahilshah6.github.io/minahilshah6/siesta-demo.html) |
+| **AI Chatbots & FAQ assistants** | Website chat widgets, product guidance, conversation flows, and chatbot prototypes |
+| **Website redesign & updates** | Layout and mobile improvements, navigation updates, new sections, and updated contact links |
 | **Logo & brand design** | Logos, color palettes, and visual styles that fit your brand |
 | **Graphic design** | Social media posts, banners, promotional graphics, and covers |
 | **Digital marketing** | Social media content planning, captions, and campaign creatives |
