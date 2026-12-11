@@ -14,13 +14,23 @@ My projects include **SIESTA**, a fashion storefront with a wishlist, shopping b
 
 I’m currently taking the **AI Mastery course at DNY Global Solutions** and exploring how AI tools can support website design and content production.
 
-## Skills & tools
+- **Current focus** · Responsive websites, storefronts, chatbots, and brand visuals.
+- **Open to collaboration** · Business websites, branding, social content, and short-form video.
+- **Currently exploring** · AI-assisted prototyping and chatbot workflows through my AI Mastery course.
 
-**Web development**  
-<kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>GitHub</kbd> <kbd>AI Chatbots</kbd>
+## Tech Stack
 
-**Creative work**  
-<kbd>Graphic design</kbd> <kbd>Logo design</kbd> <kbd>Digital marketing</kbd> <kbd>Video editing</kbd>
+### Languages & Frontend
+
+[![HTML5](https://img.shields.io/badge/HTML5-B94329?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/minahilshah6/minahilshah6/blob/main/index.html) [![CSS3](https://img.shields.io/badge/CSS3-285B9A?style=for-the-badge&logo=css&logoColor=white)](https://github.com/minahilshah6/minahilshah6/blob/main/portfolio.css) [![JavaScript](https://img.shields.io/badge/JavaScript-403B53?style=for-the-badge&logo=javascript&logoColor=white)](https://github.com/minahilshah6/minahilshah6/blob/main/siesta-demo.html)
+
+### Publishing & Chatbots
+
+[![GitHub](https://img.shields.io/badge/GitHub-34304B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/minahilshah6/minahilshah6) [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-473879?style=for-the-badge)](https://minahilshah6.github.io/minahilshah6/) [![AI Chatbots](https://img.shields.io/badge/AI%20Chatbots-1E6C61?style=for-the-badge)](https://minahilshah6.github.io/minahilshah6/siesta-demo.html)
+
+### Design & Digital Content
+
+[![Graphic Design](https://img.shields.io/badge/Graphic%20Design-53408A?style=for-the-badge)](https://minahilshah6.github.io/minahilshah6/siesta.webp) [![Logo Design](https://img.shields.io/badge/Logo%20Design-315F68?style=for-the-badge)](https://minahilshah6.github.io/minahilshah6/case-studies.html#forma-identity) [![Digital Marketing](https://img.shields.io/badge/Digital%20Marketing-78486F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/formaframe.studio/) [![Video Editing](https://img.shields.io/badge/Video%20Editing-343D69?style=for-the-badge)](https://minahilshah6.github.io/minahilshah6/case-studies.html#forma-reel)
 
 ## Services
 
@@ -41,8 +51,15 @@ I work with small businesses, independent brands, and creators on websites, visu
 [![Explore my public portfolio repository](minahil-work-banner.png)](https://github.com/minahilshah6/Minahil-portfolio)
 
 - **Minahil Shah Portfolio** · My public portfolio files. [View repository](https://github.com/minahilshah6/Minahil-portfolio)
-- **SIESTA Storefront & Chatbot** · Try the product filters, wishlist, shopping bag, and demo assistant. [Open live demo](https://minahilshah6.github.io/minahilshah6/siesta-demo.html)
-- **Forma Frame Studio showreel** · A short studio introduction covering brand design, websites, and video editing. [Watch the reel](https://www.instagram.com/p/DgxkghtRGeu/)
+- **SIESTA Fashion Storefront** · [View the design preview](https://minahilshah6.github.io/minahilshah6/siesta.webp) · [Read the case study](https://minahilshah6.github.io/minahilshah6/case-studies.html#siesta)
+- **Forma Frame Studio Identity** · [Open the logo preview](https://minahilshah6.github.io/minahilshah6/forma-frame-identity.webp) · [Read the case study](https://minahilshah6.github.io/minahilshah6/case-studies.html#forma-identity)
+- **Forma Frame Studio Showreel** · [Play the reel on my portfolio](https://minahilshah6.github.io/minahilshah6/case-studies.html#forma-reel) · [Watch on Instagram](https://www.instagram.com/p/DgxkghtRGeu/)
+
+## Website Demo
+
+**SIESTA Storefront & Chatbot** is an interactive fashion-store sample. Try the product filters, wishlist, and shopping bag, then open the chat to ask about products or sample prices.
+
+[Open the live SIESTA demo](https://minahilshah6.github.io/minahilshah6/siesta-demo.html)
 
 ## Let’s connect
 
