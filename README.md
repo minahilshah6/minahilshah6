@@ -18,15 +18,22 @@ I’m currently taking the **AI Mastery course at DNY Global Solutions** and exp
 - **Open to collaboration** · Business websites, branding, social content, and short-form video.
 - **Currently exploring** · AI-assisted prototyping and chatbot workflows through my AI Mastery course.
 
+- **Ask me about** · Website design, storefronts, chatbots, and content for small brands.
+- **What drives me** · Making it easier for people to find what they need, whether they are browsing a shop or discovering a brand.
+
 ## Tech Stack
 
 ### Languages & Frontend
 
 [![HTML5](https://img.shields.io/badge/HTML5-B94329?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/minahilshah6/minahilshah6/blob/main/index.html) [![CSS3](https://img.shields.io/badge/CSS3-285B9A?style=for-the-badge&logo=css&logoColor=white)](https://github.com/minahilshah6/minahilshah6/blob/main/portfolio.css) [![JavaScript](https://img.shields.io/badge/JavaScript-403B53?style=for-the-badge&logo=javascript&logoColor=white)](https://github.com/minahilshah6/minahilshah6/blob/main/siesta-demo.html)
 
+### Responsive Web & Interactive UI
+
+[![Responsive Web Design](https://img.shields.io/badge/Responsive%20Web%20Design-315F68?style=for-the-badge)](https://minahilshah6.github.io/minahilshah6/case-studies.html#siesta) [![Interactive Storefront](https://img.shields.io/badge/Interactive%20Storefront-3E5887?style=for-the-badge)](https://minahilshah6.github.io/minahilshah6/siesta-demo.html#new)
+
 ### Publishing & Chatbots
 
-[![GitHub](https://img.shields.io/badge/GitHub-34304B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/minahilshah6/minahilshah6) [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-473879?style=for-the-badge)](https://minahilshah6.github.io/minahilshah6/) [![AI Chatbots](https://img.shields.io/badge/AI%20Chatbots-1E6C61?style=for-the-badge)](https://minahilshah6.github.io/minahilshah6/siesta-demo.html)
+[![GitHub](https://img.shields.io/badge/GitHub-34304B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/minahilshah6/minahilshah6) [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-473879?style=for-the-badge)](https://minahilshah6.github.io/minahilshah6/) [![AI Chatbots](https://img.shields.io/badge/AI%20Chatbots-1E6C61?style=for-the-badge)](https://minahilshah6.github.io/minahilshah6/siesta-demo.html#chat)
 
 ### Design & Digital Content
 
@@ -45,7 +52,10 @@ I work with small businesses, independent brands, and creators on websites, visu
 | **Logo & brand design** | Logos, color palettes, and visual styles that fit your brand |
 | **Graphic design** | Social media posts, banners, promotional graphics, and covers |
 | **Digital marketing** | Social media content planning, captions, and campaign creatives |
-| **Short-form video editing** | Instagram Reels, promos, and brand videos with clean cuts, titles, and background audio |
+| **Short-form video editing** | Instagram Reels, product promos, and brand videos with clean cuts, titles, and background audio |
+| **Social profile setup** | Instagram and LinkedIn bios, profile links, contact information, and branded profile visuals |
+| **Website & social copy** | Homepage and About copy, product descriptions, captions, and calls to action |
+| **AI-assisted creative production** | Visual concepts, campaign ideas, short video scripts, and storyboards |
 
 [Get in touch about a project](#lets-connect)
 
@@ -62,7 +72,7 @@ I work with small businesses, independent brands, and creators on websites, visu
 
 **SIESTA Storefront & Chatbot** is an interactive fashion-store sample. Try the product filters, wishlist, and shopping bag, then open the chat to ask about products or sample prices.
 
-[Open the live SIESTA demo](https://minahilshah6.github.io/minahilshah6/siesta-demo.html)
+[Open the live SIESTA demo](https://minahilshah6.github.io/minahilshah6/siesta-demo.html) · [Open the chatbot directly](https://minahilshah6.github.io/minahilshah6/siesta-demo.html#chat)
 
 ## Let’s connect
 
